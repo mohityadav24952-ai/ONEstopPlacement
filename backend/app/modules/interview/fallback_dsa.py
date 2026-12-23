@@ -1,6 +1,6 @@
 """The curated fallback list of 100 DSA questions, used ONLY when Hynts has no sheet for the chosen company.
 
-Titles and links are exactly as supplied in ai_prompts/changes/final_polish_v2.md. Each entry is a link to
+Titles and links are a curated list. Each entry is a link to
 the problem on its own platform; no problem text is copied here.
 """
 FALLBACK_DSA: list[tuple[str, str]] = [

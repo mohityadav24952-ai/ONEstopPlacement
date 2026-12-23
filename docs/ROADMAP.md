@@ -1,7 +1,7 @@
 # Roadmap and status
 
-Source of intent: `docs/blueprint/ONEstopPlacement_Master_Project_Blueprint.pdf`.
-Numbering below is the repository's own commit stages, mapped to blueprint sections.
+Built from the original project plan.
+Numbering below is the repository's own commit stages, mapped to the plan's sections.
 Last reviewed: 2026-11-06.
 
 | Stage | Scope | Status |
